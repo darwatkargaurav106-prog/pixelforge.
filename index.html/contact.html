@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — PixelForge</title>
+<meta name="description" content="Start a project with PixelForge. Tell us what you're building and we'll tell you how we'd make it.">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/styles/system.css">
+<link rel="stylesheet" href="/assets/styles/pages.css">
+</head>
+<body>
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__tag"></span></div><div class="cursor__dot"></div></div>
+<header class="nav">
+  <a class="nav__brand" href="/" data-nogo aria-label="PixelForge home">
+    <svg class="brand-mark" viewBox="0 0 40 48" fill="none" aria-hidden="true"><path d="M6 3h8v42H6V3Zm0 0h30v14H6V3Zm28 10h8v18h-8V13Z" fill="currentColor"/></svg>
+    <span class="brand-word">Pixel<b>Forge</b></span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="/work.html">Work</a>
+    <a href="/services.html">Services</a>
+    <a href="/studio.html">Studio</a>
+    <a href="/contact.html" aria-current="page">Contact</a>
+  </nav>
+  <div class="nav__cta">
+    <a class="btn btn--coral" href="/contact.html">Start a project<span class="arr">→</span></a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <a class="menu__link" href="/work.html"><span class="n">/01</span>Work</a>
+  <a class="menu__link" href="/services.html"><span class="n">/02</span>Services</a>
+  <a class="menu__link" href="/studio.html"><span class="n">/03</span>Studio</a>
+  <a class="menu__link" href="/contact.html"><span class="n">/04</span>Contact</a>
+  <div class="menu__foot"><span>PixelForge</span><span>built, not rendered</span></div>
+</div>
+<div class="transition" aria-hidden="true"><div class="forge-p"></div></div>
+
+<main class="page">
+  <section class="page-hero">
+    <div class="shell">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><span>Forge</span><span class="sep">/</span><span>Contact</span></nav>
+      <p class="label" data-reveal>The final cast</p>
+      <h1 data-reveal="clip">Tell us what<br>you're <em class="coral">making.</em></h1>
+      <p class="lede" data-reveal>Five questions. Two minutes. We'll come back with how we'd forge it — and whether we're the right crew to do it.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="shell">
+      <div class="contact-grid" style="display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start">
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label class="field__label" for="what">What are you building? <span class="hint">/ required</span></label>
+            <input type="text" id="what" name="what" placeholder="A website, a product, an experience…" required>
+          </div>
+
+          <div class="field">
+            <span class="field__label">Project type</span>
+            <div class="chips" role="group" aria-label="Project type">
+              <button type="button" class="chip on">Website</button>
+              <button type="button" class="chip">Product</button>
+              <button type="button" class="chip">Identity</button>
+              <button type="button" class="chip">Experiment</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field__label">Timeline</span>
+            <div class="chips" role="group" aria-label="Timeline">
+              <button type="button" class="chip">Flexible</button>
+              <button type="button" class="chip">1–2 months</button>
+              <button type="button" class="chip">2–4 months</button>
+              <button type="button" class="chip">4+ months</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field__label">Budget range</span>
+            <div class="chips" role="group" aria-label="Budget range">
+              <button type="button" class="chip">&lt; $10k</button>
+              <button type="button" class="chip">$10k–25k</button>
+              <button type="button" class="chip">$25k–50k</button>
+              <button type="button" class="chip">$50k+</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="msg">Your message <span class="hint">/ what should we know?</span></label>
+            <textarea id="msg" name="msg" placeholder="The context, the goal, the thing that has to happen…"></textarea>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="email">Email <span class="hint">/ where we reply</span></label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+
+          <button type="submit" class="btn btn--solid">Send to the forge<span class="arr">→</span></button>
+        </form>
+
+        <aside class="contact-side">
+          <div class="row" data-reveal>
+            <h3>Direct</h3>
+            <p><a href="mailto:forge@pixelforge.studio">forge@pixelforge.studio</a></p>
+          </div>
+          <div class="row" data-reveal>
+            <h3>What happens next</h3>
+            <p>We read every intake ourselves. Within a couple of days you'll get a straight answer — an angle, rough approach, and honest scope. No sales script.</p>
+          </div>
+          <div class="row" data-reveal>
+            <h3>The forge floor</h3>
+            <p>Strategy → Design → Development → Experience. The same process, tuned to your thing.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="form-ok" id="formOk" role="status">
+        <div class="big">Received. <em class="coral">Into the forge.</em></div>
+        <p class="lede" style="margin:1rem auto 0">Your brief is with us. We'll reply to the email you gave us with a straight answer.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><div class="shell">
+  <div class="footer__grid">
+    <div><div class="footer__brand">Pixel<b>Forge</b></div><p class="footer__note">A digital design + development studio. We turn raw ideas into forged, working experiences.</p></div>
+    <div><h3>Sitemap</h3><div class="footer__links"><a href="/work.html">Work</a><a href="/services.html">Services</a><a href="/studio.html">Studio</a><a href="/contact.html">Contact</a></div></div>
+    <div><h3>Capabilities</h3><div class="footer__links"><a href="/services.html">Websites</a><a href="/services.html">Interaction</a><a href="/services.html">Product</a><a href="/services.html">Identity</a></div></div>
+    <div><h3>Contact</h3><div class="footer__links"><a href="mailto:forge@pixelforge.studio">forge@pixelforge.studio</a><a href="/contact.html">Start a project</a></div></div>
+  </div>
+  <div class="footer__bottom"><span>© <span class="year"></span> PixelForge Studio</span><span>Built, not rendered.</span></div>
+</div></footer>
+<script src="/assets/js/main.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var email = document.getElementById('email').value.trim();
+  var what = document.getElementById('what').value.trim();
+  if (!email || !what) {
+    document.getElementById('email').focus();
+    return;
+  }
+  this.style.display = 'none';
+  document.getElementById('formOk').classList.add('show');
+});
+</script>
+</body>
+</html>

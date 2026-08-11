@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polaris — PixelForge Work</title>
+<meta name="description" content="Polaris — a launch page built around a single, responsive 3D object. PixelForge case study.">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/styles/system.css">
+<link rel="stylesheet" href="/assets/styles/pages.css">
+</head>
+<body>
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__tag"></span></div><div class="cursor__dot"></div></div>
+<header class="nav">
+  <a class="nav__brand" href="/" data-nogo aria-label="PixelForge home">
+    <svg class="brand-mark" viewBox="0 0 40 48" fill="none" aria-hidden="true"><path d="M6 3h8v42H6V3Zm0 0h30v14H6V3Zm28 10h8v18h-8V13Z" fill="currentColor"/></svg>
+    <span class="brand-word">Pixel<b>Forge</b></span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="/work.html" aria-current="page">Work</a>
+    <a href="/services.html">Services</a>
+    <a href="/studio.html">Studio</a>
+    <a href="/contact.html">Contact</a>
+  </nav>
+  <div class="nav__cta">
+    <a class="btn btn--coral" href="/contact.html">Start a project<span class="arr">→</span></a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <a class="menu__link" href="/work.html"><span class="n">/01</span>Work</a>
+  <a class="menu__link" href="/services.html"><span class="n">/02</span>Services</a>
+  <a class="menu__link" href="/studio.html"><span class="n">/03</span>Studio</a>
+  <a class="menu__link" href="/contact.html"><span class="n">/04</span>Contact</a>
+  <div class="menu__foot"><span>PixelForge</span><span>built, not rendered</span></div>
+</div>
+<div class="transition" aria-hidden="true"><div class="forge-p"></div></div>
+
+<main class="page">
+  <section class="case-hero">
+    <div class="shell">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/work.html">Work</a><span class="sep">/</span><span>Polaris</span></nav>
+      <p class="label" data-reveal>Case study · Landing · WebGL</p>
+      <h1 data-reveal="clip">Polar<span class="coral">is.</span></h1>
+      <div class="meta-row" data-reveal>
+        <div><span class="k">Role</span><span class="v">Design · Build</span></div>
+        <div><span class="k">Year</span><span class="v">2025</span></div>
+        <div><span class="k">Discipline</span><span class="v mint">WebGL · Motion</span></div>
+        <div><span class="k">Status</span><span class="v">Speculative</span></div>
+      </div>
+    </div>
+    <div class="shell"><div class="case-band case-band--petrol" data-reveal="scale"><span class="big-word" style="color:var(--bone);text-shadow:0 0 60px color-mix(in oklab,var(--chartreuse) 60%,transparent)">P</span></div></div>
+  </section>
+
+  <section class="case-body"><div class="shell" style="display:contents">
+    <div class="k" data-reveal>01 — The problem</div>
+    <div data-reveal>
+      <h2>A launch page that has to <em class="coral">land.</em></h2>
+      <p>Product launches live or die on the first impression. Most land on a hero image and a "sign up" form — skippable in three seconds. Polaris was the opposite brief: <strong>one object, one story</strong>, and nothing allowed to look like a template.</p>
+    </div>
+  </div></section>
+
+  <section class="case-body"><div class="shell" style="display:contents">
+    <div class="k" data-reveal>02 — The idea</div>
+    <div data-reveal>
+      <h2>Build the whole page around a single object.</h2>
+      <div class="case-quote"><p>“One hero object, responsive to everything — scroll, pointer, time.”</p></div>
+      <p>Polaris is a study in restraint: a single 3D object that reacts to scroll as camera control, to the cursor as a light source, and to time as a slow, patient rotation. The entire narrative lives in how that one thing behaves.</p>
+    </div>
+  </div></section>
+
+  <section class="case-body"><div class="shell" style="display:contents">
+    <div class="k" data-reveal>03 — The build</div>
+    <div data-reveal>
+      <h2>One renderer, one object, complete control.</h2>
+      <ul>
+        <li>Scroll drives the camera — the object stays the hero.</li>
+        <li>Environment reacts to pointer position, not decorative particles.</li>
+        <li>Rendered at a capped pixel ratio for a smooth 60fps on mid-range devices.</li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="case-body"><div class="shell" style="display:contents">
+    <div class="k" data-reveal>04 — The result</div>
+    <div data-reveal>
+      <h2>Attention is <em class="mint">earned,</em> not begged.</h2>
+      <p>Polaris shows that a launch page doesn't need clutter to be memorable — it needs a single, gorgeous idea executed precisely. That's the PixelForge difference: <strong>one thing, done to perfection.</strong></p>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="shell">
+    <div class="case-next">
+      <div><span class="lbl">Back</span><br><a href="/work.html">All work <span class="coral">→</span></a></div>
+      <a class="btn btn--solid" href="/contact.html">Start a project</a>
+    </div>
+  </div></section>
+</main>
+
+<footer class="footer"><div class="shell">
+  <div class="footer__grid">
+    <div><div class="footer__brand">Pixel<b>Forge</b></div><p class="footer__note">A digital design + development studio. We turn raw ideas into forged, working experiences.</p></div>
+    <div><h3>Sitemap</h3><div class="footer__links"><a href="/work.html">Work</a><a href="/services.html">Services</a><a href="/studio.html">Studio</a><a href="/contact.html">Contact</a></div></div>
+    <div><h3>Capabilities</h3><div class="footer__links"><a href="/services.html">Websites</a><a href="/services.html">Interaction</a><a href="/services.html">Product</a><a href="/services.html">Identity</a></div></div>
+    <div><h3>Contact</h3><div class="footer__links"><a href="mailto:forge@pixelforge.studio">forge@pixelforge.studio</a><a href="/contact.html">Start a project</a></div></div>
+  </div>
+  <div class="footer__bottom"><span>© <span class="year"></span> PixelForge Studio</span><span>Built, not rendered.</span></div>
+</div></footer>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
